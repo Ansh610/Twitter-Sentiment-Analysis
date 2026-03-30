@@ -24,7 +24,7 @@ Compare sentiments across selected airlines using a histogram.
 
 Word Cloud Generation:
 
-Generate a word cloud for tweets based on their sentiment.
+Generate a word cloud for tweets based on their sentiment and viewing them accordingly.
 
 ## Dependencies
 
