@@ -4,7 +4,7 @@ import plotly.express as px
 from wordcloud import WordCloud, STOPWORDS
 import matplotlib.pyplot as plt
 
-# Set up the main app title and sidebar
+# Setting up main app and the title bar accordingly
 st.title("\U0001F4CA Sentiment Analysis of Tweets")
 st.sidebar.title("\U0001F50E Sentiment Analysis Options")
 
